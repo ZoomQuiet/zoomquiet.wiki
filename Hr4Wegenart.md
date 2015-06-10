@@ -15,6 +15,8 @@
 
 以上任何一端,有自信皆可, 复合自信加分.
 
+有意者及时邮件 `zoomquiet+hr[AT]gmail.com`
+
 (详细技术要求参考: [join us](http://www.wegenart.com/joinus/))
 
 ## 待遇
