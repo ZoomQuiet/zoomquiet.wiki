@@ -1,5 +1,5 @@
 # 为艺(Wegenart)教育科技有限公司
-![](http://itjuzi.com/thumb/?w=400&h=300&src=/images/3790fb1f603765936b1a3b0397b07900.jpg)
+[![](http://www.wegenart.com/media/logo/logo.png)](http://www.wegenart.com)
 
 - 领域: 音乐教育领域 O2O (去中介化)
 - 优势: 自制搜索系统,高质量的老师资源,高效的线上教辅工具. 
@@ -15,6 +15,7 @@
 
 以上任何一端,有自信皆可, 复合自信加分.
 
+(详细技术要求参考: [join us](http://www.wegenart.com/joinus/))
 
 ## 待遇
 
